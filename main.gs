@@ -28,6 +28,8 @@ function forwardParentSquareToBand() {
           announcement_from = 'Band Staff';
         }
 
+        console.log(`Announcement from ${announcement_from}`);
+
         const postContent = `Announcement from ${announcement_from}\n${subject}\n\n${body}`;
 
         const url = 'https://openapi.band.us/v2.2/band/post/create';
